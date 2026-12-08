@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "revision": "C478-RU1",
+  "name": "CalamityRuTranslate",
+  "version": "3.2.1.154",
+  "tml_build": "2026.8.3.0",
+  "workshop_id": "2831360228",
+  "workshop_manifest": "6473719517766479802",
+  "upstream_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2831360228",
+  "author_tmod": {
+    "bytes": 77728921,
+    "sha256": "f235eeff50f2a9c4f7f6ef5462f7e2c7f49501cf391c4bf839e953465658b240"
+  },
+  "result_tmod": {
+    "bytes": 77750141,
+    "sha256": "91d61e7f8a55b7e616b7cfb40be27948ebe676575fd2127a299217bdae1aaa9d"
+  },
+  "original_member_count": 634,
+  "added_text_keys": 190,
+  "localization_files": [
+    {
+      "path": "translations/calamity-c478/Localization/Calamity/C478/ru-RU.hjson",
+      "archive_path": "Localization/Calamity/C478/ru-RU.hjson",
+      "bytes": 20426,
+      "sha256": "c9e0c3b5614dd6726bd76e81d9136c0879c0f8e49f528a37acb3803970e7e16e",
+      "text_keys": 185
+    },
+    {
+      "path": "translations/calamity-c478/Localization/C478QoL/ru-RU.hjson",
+      "archive_path": "Localization/C478QoL/ru-RU.hjson",
+      "bytes": 706,
+      "sha256": "2aef860bdc777385894f6e5a80a4b9ccd6a70183d0a2a47818525122bc38e6a8",
+      "text_keys": 5
+    }
+  ],
+  "parser_sha256": "e312031c97a638afa01515b4aa7e0577ea41d5aad8dd013c6ddd261e018497f0",
+  "recovery_receipt_sha256": "4c98ed3ded3807fc8a8ddbe91fd10e97a68bba90638481bf8f6cf7cd0839f974",
+  "game_or_mod_code_execution_required": false,
+  "author_gameplay_code_changed": false,
+  "public_tmod_redistribution": false,
+  "reproduction": {
+    "status": "EXACT_C478_RU1_REPRODUCED_IN_MEMORY",
+    "receipt_sha256": "5e9ee9f390e16123a25423e09c089d2035b2a558dca1072a8238fb76642fb579",
+    "original_members_unchanged": 634,
+    "added_members": 2,
+    "added_text_keys": 190,
+    "result_bytes": 77750141,
+    "result_sha256": "91d61e7f8a55b7e616b7cfb40be27948ebe676575fd2127a299217bdae1aaa9d",
+    "output_written": false,
+    "game_or_mod_code_executed": false,
+    "auth_or_saves_read_or_written": false
+  }
+}

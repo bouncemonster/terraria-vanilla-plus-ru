@@ -1,0 +1,569 @@
+{
+  "Mods": {
+    "CalamityMod": {
+      "DamageClasses": {
+        "StealthDamageClass": {
+          "DisplayName": "ед. урона скрытного удара"
+        }
+      },
+      "NPCs": {
+        "Shoreskipper": {
+          "DisplayName": "Береговой прыгун"
+        },
+        "Bumblefuck": {
+          "DisplayName": "Псевдодракон"
+        },
+        "Bumblefuck2": {
+          "DisplayName": "Драконий роитель"
+        }
+      },
+      "Projectiles": {
+        "Boss": {
+          "AnahitaTelegraph": {
+            "DisplayName": "Индикатор атаки Анахиты"
+          },
+          "ApolloChargeTelegraph": {
+            "DisplayName": "Индикатор рывка Аполлона"
+          },
+          "ApolloFireball": {
+            "DisplayName": "Взрыв нестабильной плазмы"
+          },
+          "ApolloRocket": {
+            "DisplayName": "Фугасная плазменная ракета"
+          },
+          "AresDeathBeamStart": {
+            "DisplayName": "Луч-мясорубка"
+          },
+          "AresDeathBeamTelegraph": {
+            "DisplayName": "Индикатор экзо-перегрузки"
+          },
+          "AresGaussNukeProjectile": {
+            "DisplayName": "Ядерный снаряд Гаусса"
+          },
+          "AresGaussNukeProjectileBoom": {
+            "DisplayName": "Взрыв снаряда Гаусса"
+          },
+          "AresGaussNukeProjectileSpark": {
+            "DisplayName": "Искра Гаусса"
+          },
+          "AresLaserBeamStart": {
+            "DisplayName": "Экзотермический лазер"
+          },
+          "AresPlasmaBolt": {
+            "DisplayName": "Экзо-плазменный заряд"
+          },
+          "AresPlasmaFireball": {
+            "DisplayName": "Взрыв нестабильной плазмы"
+          },
+          "AresTeslaOrb": {
+            "DisplayName": "Сфера Теслы"
+          },
+          "ArtemisChargeTelegraph": {
+            "DisplayName": "Индикатор рывка Артемиды"
+          },
+          "ArtemisDeathrayTelegraph": {
+            "DisplayName": "Индикатор экзотермического луча Артемиды"
+          },
+          "ArtemisLaser": {
+            "DisplayName": "Экзо-импульсный лазер"
+          },
+          "ArtemisSpinLaserbeam": {
+            "DisplayName": "Луч Огайо"
+          },
+          "AstralFlame": {
+            "DisplayName": "Самонаводящееся астральное пламя"
+          },
+          "AstralGodRay": {
+            "DisplayName": "Луч астрального бога"
+          },
+          "AstralLaser": {
+            "DisplayName": "Астральный лазерный залп"
+          },
+          "AstralShot2": {
+            "DisplayName": "Астральный лазер"
+          },
+          "BigFlare": {
+            "DisplayName": "Большая вспышка"
+          },
+          "BigFlare2": {
+            "DisplayName": "Большая вспышка"
+          },
+          "BirbAura": {
+            "DisplayName": "Драконья аура"
+          },
+          "BirbAuraFlare": {
+            "DisplayName": "Вспышка драконьей ауры"
+          },
+          "BloodBombRTS": {
+            "DisplayName": "Кровавая бомба"
+          },
+          "BloodGeyser": {
+            "DisplayName": "Кровавый гейзер"
+          },
+          "BloodScythe": {
+            "DisplayName": "Кровавая коса"
+          },
+          "BrimstoneBall": {
+            "DisplayName": "Серный огненный шар"
+          },
+          "BrimstoneBarrage": {
+            "DisplayName": "Серный дротик"
+          },
+          "BrimstoneFire": {
+            "DisplayName": "Серный огонь"
+          },
+          "BrimstoneHellblast": {
+            "DisplayName": "Серный адский взрыв"
+          },
+          "BrimstoneHellblast2": {
+            "DisplayName": "Серный адский взрыв"
+          },
+          "BrimstoneHellfireball": {
+            "DisplayName": "Шар серного адского пламени"
+          },
+          "BrimstoneMonster": {
+            "DisplayName": "Шепчущий водоворот"
+          },
+          "BrimstoneRay": {
+            "DisplayName": "Серный луч"
+          },
+          "BrimstoneTargetRay": {
+            "DisplayName": "Прицельный серный луч"
+          },
+          "BrimstoneWave": {
+            "DisplayName": "Череп серного пламени"
+          },
+          "BrokenApolloLens": {
+            "DisplayName": "Линза"
+          },
+          "BrokenArtemisLens": {
+            "DisplayName": "Линза"
+          },
+          "BurningBolt": {
+            "DisplayName": "Пылающий заряд"
+          },
+          "BurningFireblast": {
+            "DisplayName": "Пылающий огненный взрыв"
+          },
+          "BurningGigablast": {
+            "DisplayName": "Мощный пылающий взрыв"
+          },
+          "CalamitousDart": {
+            "DisplayName": "Дротик Каламитас"
+          },
+          "CalamitousExplosion": {
+            "DisplayName": "Взрыв Каламитас"
+          },
+          "CalamitousFireball": {
+            "DisplayName": "Огненный шар Каламитас"
+          },
+          "CataclysmicFlame": {
+            "DisplayName": "Пламя Катаклизма"
+          },
+          "CatastrophicCinder": {
+            "DisplayName": "Уголёк Катастрофа"
+          },
+          "CirclingBloodScythe": {
+            "DisplayName": "Кружащаяся кровавая коса"
+          },
+          "CrimsonEye": {
+            "DisplayName": "Багровый глаз"
+          },
+          "CursedFire": {
+            "DisplayName": "Огонь глаза"
+          },
+          "DarkEnergyBall": {
+            "DisplayName": "Тёмная энергия"
+          },
+          "DarkEnergyBall2": {
+            "DisplayName": "Тёмная энергия"
+          },
+          "DesertScourgeDiveSplash": {
+            "DisplayName": "Всплеск при нырке Пустынного бича"
+          },
+          "DesertScourgeSpit": {
+            "DisplayName": "Плевок Пустынного бича"
+          },
+          "DestroyerCursedLaser": {
+            "DisplayName": "Проклятый лазер"
+          },
+          "DestroyerElectricLaser": {
+            "DisplayName": "Электрический лазер"
+          },
+          "DeusMine": {
+            "DisplayName": "Астральная мина"
+          },
+          "DeusRitualDrama": {
+            "DisplayName": "Эффект ритуала Аструм Деуса"
+          },
+          "DoGBeam": {
+            "DisplayName": "Портальный лазер"
+          },
+          "DoGBeamPortal": {
+            "DisplayName": "Лучевой портал"
+          },
+          "DoGDeathBoom": {
+            "DisplayName": "Космический взрыв"
+          },
+          "DoGFire": {
+            "DisplayName": "[ceffect/dog:Испепелитель веры]"
+          },
+          "DoGLaserWalls": {
+            "DisplayName": "[ceffect/dog:Батарея лучей погибели «Бич богов»]"
+          },
+          "DoGLaserWallsBigBeam": {
+            "DisplayName": "[ceffect/dog:Гиперсмертельный рассекатель пространства]"
+          },
+          "DoGP1EndPortal": {
+            "DisplayName": "Портал"
+          },
+          "DoGRiftCrack": {
+            "DisplayName": "Трещина искажения Пожирателя богов"
+          },
+          "DoGTeleportRift": {
+            "DisplayName": "Разлом искажения Пожирателя богов"
+          },
+          "DraedonSummonLaser": {
+            "DisplayName": "Чертовски огромный луч смерти и погибели"
+          },
+          "EssenceDust": {
+            "DisplayName": "Космическая пыль"
+          },
+          "Flare": {
+            "DisplayName": "Вспышка"
+          },
+          "FlareBomb": {
+            "DisplayName": "Вспыхивающая бомба"
+          },
+          "FlareDust": {
+            "DisplayName": "Искрящаяся пыль"
+          },
+          "FlareDust2": {
+            "DisplayName": "Вспыхивающая бомба"
+          },
+          "Flarenado": {
+            "DisplayName": "Пламенный смерч"
+          },
+          "FriendlyLaserWallBeam": {
+            "DisplayName": "Луч погибели «Бич богов»"
+          },
+          "FrostMist": {
+            "DisplayName": "Морозный туман"
+          },
+          "GolemInfernoBolt": {
+            "DisplayName": "Огненный заряд Голема"
+          },
+          "GolemInfernoBlast": {
+            "DisplayName": "Огненный взрыв Голема"
+          },
+          "GooglyEye": {
+            "DisplayName": "Глаз с бегающим зрачком"
+          },
+          "GreatSandBlast": {
+            "DisplayName": "Мощный песчаный взрыв"
+          },
+          "HellfireExplosion": {
+            "DisplayName": "Взрыв серного адского пламени"
+          },
+          "HiveBombGoliath": {
+            "DisplayName": "Бомба-улей"
+          },
+          "HolyAura": {
+            "DisplayName": "Святая аура"
+          },
+          "HolyBlast": {
+            "DisplayName": "Святой взрыв"
+          },
+          "HolyBlastFrags": {
+            "DisplayName": "Осколок святого взрыва"
+          },
+          "HolyBomb": {
+            "DisplayName": "Святая бомба"
+          },
+          "HolyBurnOrb": {
+            "DisplayName": "Святая сфера"
+          },
+          "HolyExplosionBoom": {
+            "DisplayName": "Священный взрыв"
+          },
+          "HolyFire": {
+            "DisplayName": "Святой огонь"
+          },
+          "HolyFire2": {
+            "DisplayName": "Святой огонь"
+          },
+          "HolyFlare": {
+            "DisplayName": "Святая вспышка"
+          },
+          "HolyLight": {
+            "DisplayName": "Святой свет"
+          },
+          "HolySpear": {
+            "DisplayName": "Святое копьё"
+          },
+          "HomingGasBulb": {
+            "DisplayName": "Самонаводящаяся газовая луковица"
+          },
+          "HomingGasBulbSporeGas": {
+            "DisplayName": "Газ споровой луковицы"
+          },
+          "IceBlast": {
+            "DisplayName": "Ледяной взрыв"
+          },
+          "IceBomb": {
+            "DisplayName": "Ледяная бомба"
+          },
+          "IceRain": {
+            "DisplayName": "Ледяной дождь"
+          },
+          "IchorBlob": {
+            "DisplayName": "Сгусток ихора"
+          },
+          "IchorShot": {
+            "DisplayName": "Ихоровый выстрел"
+          },
+          "IchorShower": {
+            "DisplayName": "Ихоровый ливень"
+          },
+          "Infernado": {
+            "DisplayName": "Адский смерч"
+          },
+          "Infernado2": {
+            "DisplayName": "Адский смерч"
+          },
+          "InfernadoRevenge": {
+            "DisplayName": "Адский смерч"
+          },
+          "JewelProjectile": {
+            "DisplayName": "Рубиновый заряд"
+          },
+          "LeviathanBomb": {
+            "DisplayName": "Метеоритная рвота"
+          },
+          "LeviathanSpawner": {
+            "DisplayName": "Призыватель"
+          },
+          "MajesticSparkle": {
+            "DisplayName": "Величественная искра"
+          },
+          "MoltenBlast": {
+            "DisplayName": "Взрыв расплава"
+          },
+          "MoltenBlob": {
+            "DisplayName": "Сгусток расплава"
+          },
+          "MushBomb": {
+            "DisplayName": "Грибной выстрел"
+          },
+          "MushBombFall": {
+            "DisplayName": "Падающий гриб"
+          },
+          "MushBombGround": {
+            "DisplayName": "Грибной выстрел"
+          },
+          "OldDukeGore": {
+            "DisplayName": "Сернистые останки"
+          },
+          "OldDukeSummonDrop": {
+            "DisplayName": "Кислота"
+          },
+          "OldDukeToothBallSpike": {
+            "DisplayName": "Шип"
+          },
+          "OldDukeVortex": {
+            "DisplayName": "Сернистый вихрь"
+          },
+          "OverlyDramaticDukeSummoner": {
+            "DisplayName": "Призыватель Старого герцога"
+          },
+          "PeanutRocket": {
+            "DisplayName": "Фугасная арахисовая скорлупа"
+          },
+          "PermafrostAbsoluteZeroProjectile": {
+            "DisplayName": "Абсолютный ультраноль"
+          },
+          "PermafrostBlast": {
+            "DisplayName": "Мощный взрыв Пермафроста"
+          },
+          "PermafrostBlaster": {
+            "DisplayName": "Бластер бесконечного кондиционирования"
+          },
+          "PermafrostColdheartIcicle": {
+            "DisplayName": "Сосулька холодного сердца"
+          },
+          "PermafrostMeat": {
+            "DisplayName": "Прохладное мясо"
+          },
+          "PhantomBlast": {
+            "DisplayName": "Призрачный взрыв"
+          },
+          "PhantomBlast2": {
+            "DisplayName": "Мощный призрачный взрыв"
+          },
+          "PhantomGhostShot": {
+            "DisplayName": "Мощный выстрел призрачного духа"
+          },
+          "PhantomHookShot": {
+            "DisplayName": "Выстрел призрачным крюком"
+          },
+          "PhantomMine": {
+            "DisplayName": "Призрачная сфера"
+          },
+          "PhantomShot": {
+            "DisplayName": "Призрачный выстрел"
+          },
+          "PhantomShot2": {
+            "DisplayName": "Мощный призрачный выстрел"
+          },
+          "PlagueExplosion": {
+            "DisplayName": "Взрыв чумного жала"
+          },
+          "PlagueStingerGoliath": {
+            "DisplayName": "Самонаводящееся чумное жало"
+          },
+          "PlagueStingerGoliathV2": {
+            "DisplayName": "Взрывающееся чумное жало"
+          },
+          "ProfanedSpear": {
+            "DisplayName": "Осквернённое копьё"
+          },
+          "ProvidenceCrystal": {
+            "DisplayName": "Святой кристалл"
+          },
+          "ProvidenceCrystalShard": {
+            "DisplayName": "Осколок святого кристалла"
+          },
+          "ProvidenceHolyRay": {
+            "DisplayName": "Святой луч"
+          },
+          "RavagerBlast": {
+            "DisplayName": "Опустошающий лазер"
+          },
+          "RavagerBlaster": {
+            "DisplayName": "Бластер Разрушителя"
+          },
+          "RavagerFlame": {
+            "DisplayName": "Синее пламя"
+          },
+          "RavagerNuke": {
+            "DisplayName": "Самонаводящийся ядерный снаряд"
+          },
+          "RedLightning": {
+            "DisplayName": "Красная молния"
+          },
+          "RedLightningFeather": {
+            "DisplayName": "Молниевое перо"
+          },
+          "SandBlast": {
+            "DisplayName": "Песчаный взрыв"
+          },
+          "SandPoisonCloud": {
+            "DisplayName": "Токсичное облако"
+          },
+          "SandPoisonCloudOldDuke": {
+            "DisplayName": "Токсичное облако"
+          },
+          "SandTooth": {
+            "DisplayName": "Песчаный зуб"
+          },
+          "SCalBrimstoneFireblast": {
+            "DisplayName": "Взрыв серного пламени"
+          },
+          "SCalBrimstoneGigablast": {
+            "DisplayName": "Мощный взрыв серного пламени"
+          },
+          "SCalRitualDrama": {
+            "DisplayName": "Эффект ритуала Каламитас"
+          },
+          "HomingLaserDart": {
+            "DisplayName": "Самонаводящийся дротик"
+          },
+          "HyperdeathRiftScepterBeam": {
+            "DisplayName": "Гиперсмертельный рассекатель пространства"
+          },
+          "ShadeNimbusHostile": {
+            "DisplayName": "Теневая туча"
+          },
+          "ShaderainHostile": {
+            "DisplayName": "Теневой дождь"
+          },
+          "ShadowflameFireball": {
+            "DisplayName": "Шар теневого пламени"
+          },
+          "Shadowflamethrower": {
+            "DisplayName": "Дыхание теневого пламени"
+          },
+          "SignusScythe": {
+            "DisplayName": "Коса"
+          },
+          "SirenSong": {
+            "DisplayName": "Музыкальная нота"
+          },
+          "SkyFlareRevenge": {
+            "DisplayName": "Небесная вспышка"
+          },
+          "SporeGasPlantera": {
+            "DisplayName": "Споровый газ"
+          },
+          "StormWeaverFrostWaveTelegraph": {
+            "DisplayName": "Индикатор морозной волны"
+          },
+          "SupremeCataclysmFist": {
+            "DisplayName": "Кулак ярости"
+          },
+          "SupremeCatastropheSlash": {
+            "DisplayName": "Резонирующий разрез"
+          },
+          "SwirlingFire": {
+            "DisplayName": "Огонь"
+          },
+          "TelekineticEnemyGrab": {
+            "DisplayName": "Телекинетический захват врага"
+          },
+          "TelekineticBlast": {
+            "DisplayName": "Телекинетический взрыв"
+          },
+          "ThanatosBeamStart": {
+            "DisplayName": "Луч Таноса"
+          },
+          "ThanatosBeamTelegraph": {
+            "DisplayName": "Индикатор гамма-луча дезинтеграции"
+          },
+          "ThanatosLaser": {
+            "DisplayName": "Экзо-импульсный лазер"
+          },
+          "THanosSideLaser": {
+            "DisplayName": "Боковой лазер Таноса"
+          },
+          "ThornBallSpike": {
+            "DisplayName": "Шип колючего шара"
+          },
+          "ToxicCloud": {
+            "DisplayName": "Токсичное облако"
+          },
+          "UnstableCrimulanGlob": {
+            "DisplayName": "Нестабильный багротановый сгусток"
+          },
+          "UnstableEbonianGlob": {
+            "DisplayName": "Нестабильный эбонитовый сгусток"
+          },
+          "VileClot": {
+            "DisplayName": "Мерзкий сгусток"
+          },
+          "WaterSpear": {
+            "DisplayName": "Водяное копьё"
+          },
+          "YharonBulletHellVortex": {
+            "DisplayName": "Вихрь огненного шквала"
+          },
+          "YharonFireball": {
+            "DisplayName": "Драконий огненный шар"
+          },
+          "YharonFireball2": {
+            "DisplayName": "Драконий огненный шар"
+          }
+        }
+      }
+    }
+  }
+}
