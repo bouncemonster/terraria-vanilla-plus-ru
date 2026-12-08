@@ -1,0 +1,10 @@
+{
+  "UnlimitedAmmo": false,
+  "UnlimitedConsumableWeapons": false,
+  "UnlimitedPotionBuffsOn120": false,
+  "AnglerQuestInstantReset": false,
+  "BannerRecipes": false,
+  "ModdedPiggyBankAcc": false,
+  "PylonsIgnoreEvents": false,
+  "SafeTerraformers": true
+}

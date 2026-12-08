@@ -1,0 +1,94 @@
+--- author/CensusSystem.cs
++++ Census/CensusSystem.cs
+@@ -285,7 +285,7 @@
+ 									else {
+ 										if (!CensusConfigClient.Instance.DisableConditionsText) {
+ 											if (unknown)
+-												text += $" - Townspeople spawn during the day";
++												text += " - " + Language.GetText("Mods.Census.DaytimeSpawn").Value;
+ 											else
+ 												text += $" - {t.conditions.Value}";
+ 											//	text += "\nNot coming" + $"\nNeeds: {condition}";
+--- author/Commands/TownProgressionCommand.cs
++++ Census/Commands/TownProgressionCommand.cs
+@@ -11,7 +11,7 @@
+ 
+ 		public override string Command => "TownProgress";
+ 
+-		public override string Description => "View Town Progression";
++		public override string Description => Terraria.Localization.Language.GetText("Mods.Census.TownProgressDescription").Value;
+ 
+ 		// public override string Usage => base.Usage;
+ 
+--- author/Localization/en-US_Mods.Census.hjson
++++ Census/Localization/en-US_Mods.Census.hjson
+@@ -39,6 +39,8 @@
+ }
+ 
+ Next: Next
++DaytimeSpawn: Townspeople spawn during the day
++TownProgressDescription: View Town Progression
+ 
+ SpawnConditions: {
+ 	Unknown: Conditions unknown
+--- author/Localization/ru-RU_Mods.Census.hjson
++++ Census/Localization/ru-RU_Mods.Census.hjson
+@@ -8,7 +8,7 @@
+ 				'''
+ 				При наведении на иконку заселившегося в мире НИПа в меню заселения, 
+ 				возле игрока появится стрелка, указывающая на его местоположение
+-				Пригодиться, чтобы находить НИПов, которых вы не смогли найти с помощью карты
++				Поможет найти НИПов, которых не удалось отыскать на карте
+ 				'''
+ 		}
+ 
+@@ -25,17 +25,19 @@
+ 		Headers.DeveloperOptions: "[c/ff0000:Настройки разработчика]"
+ 
+ 		DisableAutoLocalization: {
+-			Label: Отключить автолокализацию
++			Label: Отключить добавление ключей локализации
+ 			Tooltip:
+ 				'''
+-				Census автоматически переводит непереведённые условия заселения НИПов из некоторых модов
+-				Включите эту настройку, чтобы отключить автоматический перевод
++				По умолчанию Census добавляет ключи локализации для условий появления городских НИПов в собираемые моды.
++				Включите эту настройку, чтобы отключить добавление ключей.
+ 				'''
+ 		}
+ 	}
+ }
+ 
+ Next: Следующий
++DaytimeSpawn: Городские жители появляются днём
++TownProgressDescription: Показать, какие жители заселились и какие готовы к заселению
+ 
+ SpawnConditions: {
+ 	Unknown: Условия заселения неизвестны
+@@ -45,8 +47,8 @@
+ 	Demolitionist: Необходимо наличие любой взрывчатки в инвентаре и заселившийся в мире торговец
+ 	DyeTrader:
+ 		'''
+-		Необходимо наличие красителя, ингредиента для красителя
+-		или странного растения в инвентаре и минимум 4 заселившихся в мире НИПов
++		Необходимо найти предмет для красителя, а также
++		победить босса или найти странное растение
+ 		'''
+ 	Angler: Можно найти в океане
+ 	BestiaryGirl: Необходимо открыть бестиарий минимум на 10%
+@@ -81,13 +83,13 @@
+ 	TownDog: Необходимо использовать [i:LicenseDog] разрешение на собаку, купить которое можно у зоолога
+ 	TownBunny: Необходимо использовать [i:LicenseBunny] разрешение на кролика, купить которое можно у зоолога
+ 	TownSlimeBlue: Необходимо победить Короля Слизней
+-	TownSlimeGreen: Необходимо событие Вечеринки
++	TownSlimeGreen: Необходима вечеринка, начавшаяся естественным образом
+ 	TownSlimeOld:
+ 		'''
+ 		Необходимо открыть [i:GoldenKey] золотым ключом 
+ 		старый трясущийся сундук, появляющийся в пещерах после победы над Скелетроном
+ 		'''
+-	TownSlimePurple: Необходимо лопнуть шарик неуклюжего слизня на шарике, появляющегося в космсое
++	TownSlimePurple: Необходимо лопнуть шарик неуклюжего слизня, появляющегося в космическом слое
+ 	TownSlimeRainbow: Необходимо бросить [i:GelBalloon] блестящий слизевой шарик в мерцание
+ 	TownSlimeRed: Можно выловить удочкой во время кровавой луны
+ 	TownSlimeYellow: Необходимо осыпать [i:PurificationPowder] очищающим порошком таинственную лягушку, появляющуюся в джунглях

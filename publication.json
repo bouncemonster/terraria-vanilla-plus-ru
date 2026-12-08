@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/bouncemonster/terraria-vanilla-plus-ru",
+  "branch": "main",
+  "pages_project": "terraria-vanilla-plus-ru",
+  "pages_directory": "pages",
+  "pages_url": "https://terraria-vanilla-plus-ru.pages.dev/",
+  "publication_state": "source_ready_not_yet_published",
+  "steam_guide_state": "draft_source_only_no_guide_id",
+  "no_existing_game_repository_found_by_owner": true,
+  "pages_mode": "self_contained_worker_direct_upload_empty_assets_manifest"
+}

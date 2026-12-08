@@ -1,0 +1,7 @@
+{
+  "RecursionLimit": 128,
+  "OreMultiplier": 1.0,
+  "ManaConsumption": 1.0,
+  "CreativeMode": false,
+  "AggressiveModCompatibility": false
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "project": "Terraria · Vanilla+ · Calamity RU",
+  "revision": "2026.12.08-r1",
+  "scope": "new_additions_only",
+  "payloads": [
+    {
+      "item_id": "2565639705",
+      "name": "Ore Excavator",
+      "content_manifest": "2308374214789922195",
+      "author_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2565639705",
+      "kind": "file",
+      "workshop_relative": "1281930/2565639705/2024.6/OreExcavator.tmod",
+      "stage_target": "profile/Mods/OreExcavator.tmod",
+      "files": [
+        {
+          "path": "OreExcavator.tmod",
+          "bytes": 245666,
+          "sha256": "64d439086be53f53659ae7d4f11db55b3c9966a0b99075c71c8d95b114125489"
+        }
+      ]
+    },
+    {
+      "item_id": "2570931073",
+      "name": "Fargo's Mutant Mod",
+      "content_manifest": "8876970448767214571",
+      "author_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2570931073",
+      "kind": "file",
+      "workshop_relative": "1281930/2570931073/2026.2/Fargowiltas.tmod",
+      "stage_target": "profile/Mods/Fargowiltas.tmod",
+      "files": [
+        {
+          "path": "Fargowiltas.tmod",
+          "bytes": 1248380,
+          "sha256": "08606f98ecd659923c9dd7dd1988e962a9cb5548f05665a1a15ccb8539656a12"
+        }
+      ]
+    }
+  ]
+}

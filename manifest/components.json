@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "project": "Terraria · Vanilla+ · Calamity RU",
+  "revision": "2026.12.08-r2",
+  "date": "2026-12-09",
+  "game_version": "Terraria 1.4.4.9 · tModLoader 2026.10.3.1",
+  "components": [
+    {
+      "name": "Calamity Mod",
+      "version": "2.2.4",
+      "workshop_id": "2824688072",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2824688072",
+      "role": "Новые боссы, биомы, предметы и длинная линия развития после оригинальной игры.",
+      "author": "Calamity Mod Team"
+    },
+    {
+      "name": "Calamity Mod Music",
+      "version": "2.1",
+      "workshop_id": "2824688266",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2824688266",
+      "role": "Музыкальное сопровождение содержания Calamity.",
+      "author": "Calamity Mod Music contributors"
+    },
+    {
+      "name": "Calamity Russian",
+      "version": "3.2.1.154 + C478-RU1",
+      "workshop_id": "2831360228",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2831360228",
+      "role": "Авторская русификация с сохранённым дополнительным русским слоем проекта.",
+      "author": "Авторы Calamity Russian; дополнительный слой проекта"
+    },
+    {
+      "name": "Boss Checklist",
+      "version": "2.2.4",
+      "workshop_id": "2669644269",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2669644269",
+      "role": "Журнал боссов, порядок прохождения и информация о призыве.",
+      "author": "Jopojelly и участники Boss Checklist"
+    },
+    {
+      "name": "Magic Storage",
+      "version": "0.7.0.11",
+      "workshop_id": "2563309347",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2563309347",
+      "role": "Общее хранилище и работа с предметами через единый интерфейс.",
+      "author": "Авторы Magic Storage"
+    },
+    {
+      "name": "Serous Common Lib",
+      "version": "1.0.7",
+      "workshop_id": "2908170107",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2908170107",
+      "role": "Необходимая библиотека зависимых модов; не считается отдельным сюжетным расширением.",
+      "author": "Serous"
+    },
+    {
+      "name": "Recipe Browser",
+      "version": "0.12.0.3",
+      "workshop_id": "2619954303",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2619954303",
+      "role": "Поиск рецептов, компонентов и способов применения предметов.",
+      "author": "Jopojelly и участники Recipe Browser"
+    },
+    {
+      "name": "Census",
+      "version": "0.5.2.8 + RU1",
+      "workshop_id": "2687866031",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2687866031",
+      "role": "Список городских NPC с условиями появления; наш русский ресурс и русские отображаемые названия.",
+      "author": "JavidPack и участники Census; RU1 проекта"
+    },
+    {
+      "name": "Ore Excavator",
+      "version": "0.8.9",
+      "workshop_id": "2565639705",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2565639705",
+      "role": "Цепная добыча с ограничением глубины 128, без множителя руды и творческого режима.",
+      "author": "CrazyContraption"
+    },
+    {
+      "name": "Fargo’s Mutant Mod",
+      "version": "3.3.6.7",
+      "workshop_id": "2570931073",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2570931073",
+      "role": "NPC для подготовки к повторным боссам, инструменты и терраформирование. Выбран без Fargo’s Souls.",
+      "author": "Fargowilta, Terry N. Muse, Javyz и участники"
+    }
+  ],
+  "load_order": "tModLoader dependency resolver; no manual load-order override",
+  "installation": {
+    "status": "INSTALLED_EXACT_READBACK_NOT_NATIVE_VERIFIED",
+    "profile_sha256": "55ba6292ce049b768a18affbf9461ce349fea1fc95e801553a0b2ac6c3b4b13c",
+    "added_items": [
+      "2565639705",
+      "2570931073"
+    ],
+    "finished_utc": "2026-12-08T20:45:19.734936+00:00",
+    "save_files_read_or_written": false
+  },
+  "public_package_scope": "source, manifests, owned translation changes, settings and stage-only recipe; no game or third-party binary mirror",
+  "installed_tmod_pins": [
+    {
+      "name": "CalamityMod",
+      "version": "2.2.4",
+      "tml_build": "2026.6.3.4",
+      "sha256": "d50fea9025f88ee2073c00e3482976ca1e6ea54d0b8770eb7810bb7b280397d6",
+      "bytes": 120256123,
+      "workshop_id": "2824688072",
+      "content_manifest": "9114122658835533671"
+    },
+    {
+      "name": "CalamityModMusic",
+      "version": "2.1",
+      "tml_build": "2025.12.3.0",
+      "sha256": "ca202bc18ae690d5ea7267b42c9ec8162241a19aafc9efdf40eff0a59eada9e5",
+      "bytes": 187897536,
+      "workshop_id": "2824688266",
+      "content_manifest": "7020942510722799195"
+    },
+    {
+      "name": "CalamityRuTranslate",
+      "version": "3.2.1.154",
+      "tml_build": "2026.8.3.0",
+      "sha256": "91d61e7f8a55b7e616b7cfb40be27948ebe676575fd2127a299217bdae1aaa9d",
+      "bytes": 77750141,
+      "workshop_id": "2831360228",
+      "content_manifest": "6473719517766479802",
+      "private_revision": "C478-RU1"
+    },
+    {
+      "name": "BossChecklist",
+      "version": "2.2.4",
+      "tml_build": "2026.3.3.0",
+      "sha256": "2fa4bb4240c969b5bb3d8e8354e0ce27e5595c2401e8008f4c6152dbac07b92d",
+      "bytes": 837172,
+      "workshop_id": "2669644269",
+      "content_manifest": "4893402204644262354"
+    },
+    {
+      "name": "MagicStorage",
+      "version": "0.7.0.11",
+      "tml_build": "2025.7.3.0",
+      "sha256": "58b382ec0f9845f5430e5f4746642cb938a482dfacb3b62eac79b932fb6b959f",
+      "bytes": 1660730,
+      "workshop_id": "2563309347",
+      "content_manifest": "3092052560623483097"
+    },
+    {
+      "name": "SerousCommonLib",
+      "version": "1.0.7",
+      "tml_build": "2026.9.3.1",
+      "sha256": "1c5e51111ed01a1dfda943ff42651b756152d8d6cab6484c4b792924c0815ded",
+      "bytes": 97649,
+      "workshop_id": "2908170107",
+      "content_manifest": "9077090145631669532"
+    },
+    {
+      "name": "RecipeBrowser",
+      "version": "0.12.0.3",
+      "tml_build": "2026.7.3.0",
+      "sha256": "efc90e330ae365244ca8f024904351e6a97668ffd4fac7cd5d936d857eb6958b",
+      "bytes": 426146,
+      "workshop_id": "2619954303",
+      "content_manifest": "8415489336500960837"
+    },
+    {
+      "name": "Census",
+      "version": "0.5.2.8",
+      "tml_build": "2026.10.3.1",
+      "sha256": "793320b8081d39170551428e6b88e70168c04070dcfded8931293affbceb9313",
+      "bytes": 60887,
+      "upstream_workshop_id": "2687866031",
+      "private_revision": "VANILLA-CENSUS-RU1",
+      "source_commit": "6d5f50a71d949999943e7941ace5a2c0cef29a08"
+    },
+    {
+      "name": "OreExcavator",
+      "version": "0.8.9",
+      "tml_build": "2024.6.3.1",
+      "sha256": "64d439086be53f53659ae7d4f11db55b3c9966a0b99075c71c8d95b114125489",
+      "bytes": 245666,
+      "workshop_id": "2565639705",
+      "content_manifest": "2308374214789922195"
+    },
+    {
+      "name": "Fargowiltas",
+      "version": "3.3.6.7",
+      "tml_build": "2026.2.3.0",
+      "sha256": "08606f98ecd659923c9dd7dd1988e962a9cb5548f05665a1a15ccb8539656a12",
+      "bytes": 1248380,
+      "workshop_id": "2570931073",
+      "content_manifest": "8876970448767214571"
+    }
+  ],
+  "native_acceptance": {
+    "scope": "menu and normal exit",
+    "application_exit_code": 0,
+    "personal_world_opened": false,
+    "status_text": "Все десять модов загружены до русского главного меню; выход через «Выйти» завершился штатно, код 0. Принята проверка запуска и выхода 9 декабря в 00:17 МСК. Новая игровая сессия с двумя добавленными модами отдельно не проверена.",
+    "evidence_sha256": {
+      "terraria-observe-menu-01.json": "e08f64b15707e4a88acc2392d5ad065f9b68175eae7d7a1eb23186f6525b6435",
+      "terraria-terminal-inhibit.json": "6d62f53c789f0f5fa08eb1a3dc513312027f2c735b6cdb3361b3384cef90bc47"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.staging/
+local-build/
+*.dll
+*.tmod
+*.mod
+*.zip

@@ -1,0 +1,11 @@
+Terraria · Vanilla+ · Calamity RU
+
+Calamity 2.2.4 с музыкой, русским текстом, общим хранилищем, рецептами и журналом боссов. Fargo’s Mutant облегчает повторные бои и подготовку, а ограниченный Ore Excavator сокращает рутинную добычу.
+
+Состав: Calamity Mod 2.2.4; Calamity Mod Music 2.1; Calamity Russian 3.2.1.154 + C478-RU1; Boss Checklist 2.2.4; Magic Storage 0.7.0.11; Serous Common Lib 1.0.7; Recipe Browser 0.12.0.3; Census 0.5.2.8 + RU1; Ore Excavator 0.8.9; Fargo’s Mutant Mod 3.3.6.7.
+
+Все десять модов загружены до русского главного меню; выход через «Выйти» завершился штатно, код 0. Принята проверка запуска и выхода 9 декабря в 00:17 МСК. Новая игровая сессия с двумя добавленными модами отдельно не проверена.
+
+Подробности: https://terraria-vanilla-plus-ru.pages.dev/
+Исходники: https://github.com/bouncemonster/terraria-vanilla-plus-ru
+Все проекты: https://simundis.com/vanilla-plus/
