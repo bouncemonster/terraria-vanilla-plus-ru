@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "observed_date": "2026-12-09",
+  "environment": "Steam Deck, native Linux, Terraria 1.4.4.9 / tModLoader 2026.10.3.1 / Calamity 2.2.4 / 10 mods",
+  "scenarios": {
+    "QOL-RU1": {
+      "profile_sha256": "98c41b9a2928866df2c61dd541278caf5f21f98cd0ebab5dc45b6a7275ea617f",
+      "new_qa_world": true,
+      "meaningful_action": "Chopped one tree and collected 30 wood",
+      "save_and_natural_exit_utc": "2026-12-09T14:41:51.751887+00:00",
+      "new_process_restore": true,
+      "restored_state": [
+        "30 wood",
+        "chopped tree absent"
+      ],
+      "second_natural_exit_utc": "2026-12-09T14:49:06.814282+00:00",
+      "exit_codes": [
+        0,
+        0
+      ]
+    },
+    "QOL-RU1-headerfix": {
+      "profile_sha256": "4d1bcce7ab3ad8f21fca6e9561255d00a680c8160b15a030e0097255fda4c2f8",
+      "installed_utc": "2026-12-09T15:04:37.046048+00:00",
+      "header_observed": "Настройки мира - Замена",
+      "header_frame_sha256": "ffd68b167a7b1620e7f9061e37d57ef9ea4ea2dd3ee5d0bc20f932f330696ac9",
+      "previous_qa_world_restored_utc": "2026-12-09T15:11:24.608146+00:00",
+      "restored_state": [
+        "30 wood",
+        "chopped tree absent"
+      ],
+      "save_and_natural_exit_utc": "2026-12-09T15:14:01.409866+00:00",
+      "exit_code": 0,
+      "same_revision_full_save_cold_cycle_repeated": false,
+      "protected_files_unchanged_at_install": 34
+    }
+  },
+  "current_files": {
+    "profile.json": {
+      "bytes": 224731,
+      "sha256": "4d1bcce7ab3ad8f21fca6e9561255d00a680c8160b15a030e0097255fda4c2f8"
+    },
+    "profile/Mods/OreExcavator.tmod": {
+      "bytes": 246667,
+      "sha256": "779a1e037befc4972dc39c0bf4ca88ad6396b52a89fdd4490af9e59522724514"
+    },
+    "profile/Mods/Fargowiltas.tmod": {
+      "bytes": 1248558,
+      "sha256": "fab35888a9e14464e3af3aa20e5e48124c81443704bc7792273f21e9f27fe357"
+    }
+  },
+  "logs": {
+    "session1": {
+      "stdout_bytes": 76014,
+      "stdout_sha256": "564f9cac7d1e83733f1d942fd5aff9f1db07a2f94fccc9ef53cac894068fb9a4",
+      "errors": []
+    },
+    "session2": {
+      "stdout_bytes": 62501,
+      "stdout_sha256": "13165c749744f9cf4044d10e2c1f14589bfd34742020ea92224713fe811698b1",
+      "errors": []
+    },
+    "session3": {
+      "stdout_bytes": 63357,
+      "stdout_sha256": "99491f487d4bce18946b96466e7defd524d1648a979858190b6c8dc1fd9b3f75",
+      "errors": []
+    }
+  },
+  "controller_verify": {
+    "exit_code": 0,
+    "mods": 10,
+    "utc": "2026-12-09T15:15:23.833445+00:00"
+  },
+  "limits": [
+    "No long campaign or boss-fight acceptance",
+    "No measured FPS claim",
+    "No overall translation percentage",
+    "Fargo GoldenCrate proved by exact native localization loader; dedicated player-visible rendering not observed"
+  ]
+}

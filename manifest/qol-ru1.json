@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "QOL-RU1",
+  "revision": "QOL-RU1-headerfix",
   "packages": [
     {
       "name": "OreExcavator",
@@ -16,14 +16,19 @@
       "locale": {
         "path": "translations/qol-ru1/OreExcavator/ru-RU.hjson",
         "archive_path": "Localization/zzVanillaPlusQoL/ru-RU.hjson",
-        "bytes": 756,
-        "sha256": "8937e760cc7cf531341b612378197554601fade99edea82fd8c83911fee98483",
+        "bytes": 951,
+        "sha256": "74a5e71b47d1a6a2943d7d02b1d0f891d66eb3b748f0fc3bbcc1a96993401f23",
         "keys": [
           "Mods.OreExcavator.Config.Server.CreativeMode.Description",
+          "Mods.OreExcavator.Config.Server.Headers.Items",
           "Mods.OreExcavator.Configs.OreExcavatorConfig_Client.modVersions.Label"
         ]
       },
       "result": {
+        "bytes": 246667,
+        "sha256": "779a1e037befc4972dc39c0bf4ca88ad6396b52a89fdd4490af9e59522724514"
+      },
+      "previous_result": {
         "bytes": 246472,
         "sha256": "6573523b20319dd3d4856278d4e118f04eba2da571fb0a462aa586c84f0b67e8"
       }
@@ -54,7 +59,7 @@
       }
     }
   ],
-  "source_repository_revision": "0496b7d2dd260e6a7fcf313a02c5be99d156233e",
+  "source_repository_revision": "8acc319d76dbf052081c53c06358b8aedadc8dff",
   "parser_sha256": "e312031c97a638afa01515b4aa7e0577ea41d5aad8dd013c6ddd261e018497f0",
   "loader_version": "2026.10.3.1",
   "loader_sha256": "a77d5c150323acb3cf12dd13c5ce2b928eeced9b99768cd59f71a81a68027141",
@@ -62,5 +67,8 @@
   "author_members_unchanged": 428,
   "original_gameplay_code_changed": false,
   "public_tmod_redistribution": false,
-  "installed": false
+  "installed": false,
+  "previous_revision": "QOL-RU1",
+  "own_key_count": 4,
+  "header_fix": "Mods.OreExcavator.Config.Server.Headers.Items"
 }

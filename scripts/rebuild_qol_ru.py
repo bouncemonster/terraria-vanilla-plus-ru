@@ -133,7 +133,7 @@ def main():
              not os.path.lexists(output), 'output_directory_must_be_new')
         need(not output.is_relative_to(source) and not output.is_relative_to(root), 'output_overlaps_inputs')
     recipe = json.loads((root / 'manifest/qol-ru1.json').read_text(encoding='utf-8'), object_pairs_hook=unique_object)
-    need(recipe['revision'] == 'QOL-RU1' and tuple(r['name'] for r in recipe['packages']) == NAMES,
+    need(recipe['revision'] == 'QOL-RU1-headerfix' and tuple(r['name'] for r in recipe['packages']) == NAMES,
          'recipe_scope_changed')
     parser_path = root / 'scripts/tmod_inventory.py'
     need(parser_path.resolve() == parser_path and sha(parser_path.read_bytes()) == PARSER_SHA, 'reviewed_parser_changed')
@@ -162,7 +162,7 @@ def main():
                 stream.flush()
                 os.fsync(stream.fileno())
             need((output / name).read_bytes() == data, 'output_readback')
-    print(json.dumps({'revision': 'QOL-RU1', 'status': 'VERIFIED_IN_MEMORY' if output is None else 'STAGED_NOT_INSTALLED',
+    print(json.dumps({'revision': 'QOL-RU1-headerfix', 'status': 'VERIFIED_IN_MEMORY' if output is None else 'STAGED_NOT_INSTALLED',
                       'packages': receipts, 'output': str(output) if output else None,
                       'original_dlls_Info_and_localizations_unchanged': True,
                       'game_or_mod_code_executed': False, 'installed': False,

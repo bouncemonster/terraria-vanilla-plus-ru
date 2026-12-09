@@ -3,6 +3,9 @@
     "OreExcavator": {
       "Config": {
         "Server": {
+          "Headers": {
+            "Items": "{$Mods.OreExcavator.Config.Server.Headers.Header}{$Mods.OreExcavator.Config.Common.HeaderBuffer} {$Mods.OreExcavator.UI.Mode.Replacing}"
+          },
           "CreativeMode": {
             "Description": "При включении не будут выпадать предметы\nПредметы не будут расходоваться, и сила добычи будет игнорироваться. {$Mods.OreExcavator.Config.Common.Performance.EnableImproves}\nНо это также может быть рассмотрено как мошенничество... {$Mods.OreExcavator.Config.Common.WorkInProgress}"
           }

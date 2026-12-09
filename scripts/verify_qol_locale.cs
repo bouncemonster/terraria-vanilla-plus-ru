@@ -1,4 +1,4 @@
-// Offline checker for the exact Round 6 Terraria localization candidate.
+// Offline checker for the exact QOL-RU1-headerfix Terraria localization candidate.
 // Invoke only in a fresh, read-only OS sandbox; no game entry point is called.
 // Compile against .NET 8 BCL references. There are no compile-time game references.
 using System;
@@ -20,6 +20,9 @@ internal static class LocaleCheck
     private const string TmlSha = "a77d5c150323acb3cf12dd13c5ce2b928eeced9b99768cd59f71a81a68027141";
     private const string Creative = "Mods.OreExcavator.Config.Server.CreativeMode.Description";
     private const string CreativeAlias = "Mods.OreExcavator.Configs.OreExcavatorConfig_Server.creativeMode.Tooltip";
+    private const string WorldHeader = "Mods.OreExcavator.Config.Server.Headers.Items";
+    private const string MissingSwapping = "Mods.OreExcavator.Swapping";
+    private const string OldWorldHeader = "{$Mods.OreExcavator.Config.Server.Headers.Header}{$Mods.OreExcavator.Config.Common.HeaderBuffer} {$Mods.OreExcavator.Swapping}";
     private static readonly Version TmlVersion = new Version("2026.10.3.1");
     private static readonly Regex References = new Regex(@"{\$([\w\./]+)(?:@(\d+))?}");
     private static readonly Regex Arguments = new Regex(@"(?<={\^?)(\d+)(?=(?::[^\r\n]+?)?})");
@@ -263,10 +266,43 @@ internal static class LocaleCheck
         foreach (string key in expected.Keys.Concat(aliases)) {
             var trace = new HashSet<string>(StringComparer.Ordinal);
             string expanded = Expand(key, newEffective, trace);
+            string oldExpanded = null;
+            string oldExpansionStatus = "RESOLVED_STRICT";
+            string expectedOldMissing = null;
+            string oldExpansionError = null;
+            if (key == WorldHeader) {
+                Need(name == "OreExcavator" && oldEffective[key] == OldWorldHeader,
+                    "Unexpected baseline world-header value");
+                Need(!oldEffective.ContainsKey(MissingSwapping), "Missing baseline key unexpectedly exists");
+                string expectedError = "Unresolved copy reference: " + MissingSwapping + " from " + WorldHeader;
+                bool rejected = false;
+                try {
+                    Expand(key, oldEffective, new HashSet<string>(StringComparer.Ordinal));
+                }
+                catch (InvalidDataException error) {
+                    Need(error.Message == expectedError, "Unexpected baseline header failure: " + error.Message);
+                    oldExpansionError = error.Message;
+                    rejected = true;
+                }
+                Need(rejected, "Baseline dangling Swapping reference did not fail strict expansion");
+                oldExpansionStatus = "EXPECTED_UNRESOLVED_REFERENCE";
+                expectedOldMissing = MissingSwapping;
+                Need(expanded == "Настройки мира - Замена", "Unexpected expanded world header");
+                Need(trace.SetEquals(new[] {
+                    "Mods.OreExcavator.Config.Server.Headers.Header",
+                    "Mods.OreExcavator.Config.Common.HeaderBuffer",
+                    "Mods.OreExcavator.UI.Mode.Replacing"
+                }), "Unexpected new world-header dependency chain");
+            }
+            else {
+                oldExpanded = Expand(key, oldEffective, new HashSet<string>(StringComparer.Ordinal));
+            }
             rows.Add(new {
                 key, declared_in_english = en.ContainsKey(key), old_effective = oldEffective[key],
-                old_expanded = Expand(key, oldEffective, new HashSet<string>(StringComparer.Ordinal)),
+                old_expanded = oldExpanded, old_expansion_status = oldExpansionStatus,
+                expected_old_unresolved_reference = expectedOldMissing, old_expansion_error = oldExpansionError,
                 staged_effective = newEffective[key], staged_expanded = expanded,
+                staged_expansion_status = "RESOLVED_STRICT",
                 reference_keys = trace.OrderBy(k => k, StringComparer.Ordinal).ToArray()
             });
         }
@@ -287,7 +323,7 @@ internal static class LocaleCheck
             string oreOld = Path.GetFullPath(args[1]), oreNew = Path.GetFullPath(args[2]);
             string fargoOld = Path.GetFullPath(args[3]), fargoNew = Path.GetFullPath(args[4]);
             const string oreOldSha = "64d439086be53f53659ae7d4f11db55b3c9966a0b99075c71c8d95b114125489";
-            const string oreNewSha = "6573523b20319dd3d4856278d4e118f04eba2da571fb0a462aa586c84f0b67e8";
+            const string oreNewSha = "779a1e037befc4972dc39c0bf4ca88ad6396b52a89fdd4490af9e59522724514";
             const string fargoOldSha = "08606f98ecd659923c9dd7dd1988e962a9cb5548f05665a1a15ccb8539656a12";
             const string fargoNewSha = "fab35888a9e14464e3af3aa20e5e48124c81443704bc7792273f21e9f27fe357";
             Preflight(oreOld, oreOldSha, "OreExcavator", "0.8.9");
@@ -297,6 +333,7 @@ internal static class LocaleCheck
             BindLoader(game);
             var ore = Check("OreExcavator", oreOld, oreNew, oreOldSha, oreNewSha, new Dictionary<string, string> {
                 [Creative] = "При включении не будут выпадать предметы\nПредметы не будут расходоваться, и сила добычи будет игнорироваться. {$Mods.OreExcavator.Config.Common.Performance.EnableImproves}\nНо это также может быть рассмотрено как мошенничество... {$Mods.OreExcavator.Config.Common.WorkInProgress}",
+                [WorldHeader] = "{$Mods.OreExcavator.Config.Server.Headers.Header}{$Mods.OreExcavator.Config.Common.HeaderBuffer} {$Mods.OreExcavator.UI.Mode.Replacing}",
                 ["Mods.OreExcavator.Configs.OreExcavatorConfig_Client.modVersions.Label"] = "Версии модов"
             }, new[] { CreativeAlias });
             var fargo = Check("Fargowiltas", fargoOld, fargoNew, fargoOldSha, fargoNewSha, new Dictionary<string, string> {
