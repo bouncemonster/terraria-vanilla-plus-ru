@@ -1,0 +1,9 @@
+{
+  "Mods": {
+    "Fargowiltas": {
+      "RecipeGroups": {
+        "GoldenCrate": "Золотой ящик"
+      }
+    }
+  }
+}

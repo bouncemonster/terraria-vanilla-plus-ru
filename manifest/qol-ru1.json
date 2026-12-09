@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "revision": "QOL-RU1",
+  "packages": [
+    {
+      "name": "OreExcavator",
+      "version": "0.8.9",
+      "tml_build": "2024.6.3.1",
+      "workshop_id": "2565639705",
+      "workshop_manifest": "2308374214789922195",
+      "source": {
+        "bytes": 245666,
+        "sha256": "64d439086be53f53659ae7d4f11db55b3c9966a0b99075c71c8d95b114125489",
+        "members": 15
+      },
+      "locale": {
+        "path": "translations/qol-ru1/OreExcavator/ru-RU.hjson",
+        "archive_path": "Localization/zzVanillaPlusQoL/ru-RU.hjson",
+        "bytes": 756,
+        "sha256": "8937e760cc7cf531341b612378197554601fade99edea82fd8c83911fee98483",
+        "keys": [
+          "Mods.OreExcavator.Config.Server.CreativeMode.Description",
+          "Mods.OreExcavator.Configs.OreExcavatorConfig_Client.modVersions.Label"
+        ]
+      },
+      "result": {
+        "bytes": 246472,
+        "sha256": "6573523b20319dd3d4856278d4e118f04eba2da571fb0a462aa586c84f0b67e8"
+      }
+    },
+    {
+      "name": "Fargowiltas",
+      "version": "3.3.6.7",
+      "tml_build": "2026.2.3.0",
+      "workshop_id": "2570931073",
+      "workshop_manifest": "8876970448767214571",
+      "source": {
+        "bytes": 1248380,
+        "sha256": "08606f98ecd659923c9dd7dd1988e962a9cb5548f05665a1a15ccb8539656a12",
+        "members": 413
+      },
+      "locale": {
+        "path": "translations/qol-ru1/Fargowiltas/ru-RU.hjson",
+        "archive_path": "Localization/zzVanillaPlusQoL/ru-RU.hjson",
+        "bytes": 128,
+        "sha256": "5599a8582528f0ae962c239b681ec7cf40993534d9a797468b1e3e0f87a43a96",
+        "keys": [
+          "Mods.Fargowiltas.RecipeGroups.GoldenCrate"
+        ]
+      },
+      "result": {
+        "bytes": 1248558,
+        "sha256": "fab35888a9e14464e3af3aa20e5e48124c81443704bc7792273f21e9f27fe357"
+      }
+    }
+  ],
+  "source_repository_revision": "0496b7d2dd260e6a7fcf313a02c5be99d156233e",
+  "parser_sha256": "e312031c97a638afa01515b4aa7e0577ea41d5aad8dd013c6ddd261e018497f0",
+  "loader_version": "2026.10.3.1",
+  "loader_sha256": "a77d5c150323acb3cf12dd13c5ce2b928eeced9b99768cd59f71a81a68027141",
+  "loader_source_commit": "34c42cdbe34c8f7c4eff72d318710768acd31928",
+  "author_members_unchanged": 428,
+  "original_gameplay_code_changed": false,
+  "public_tmod_redistribution": false,
+  "installed": false
+}

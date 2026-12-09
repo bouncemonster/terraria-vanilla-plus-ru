@@ -1,0 +1,20 @@
+{
+  "Mods": {
+    "OreExcavator": {
+      "Config": {
+        "Server": {
+          "CreativeMode": {
+            "Description": "При включении не будут выпадать предметы\nПредметы не будут расходоваться, и сила добычи будет игнорироваться. {$Mods.OreExcavator.Config.Common.Performance.EnableImproves}\nНо это также может быть рассмотрено как мошенничество... {$Mods.OreExcavator.Config.Common.WorkInProgress}"
+          }
+        }
+      },
+      "Configs": {
+        "OreExcavatorConfig_Client": {
+          "modVersions": {
+            "Label": "Версии модов"
+          }
+        }
+      }
+    }
+  }
+}
