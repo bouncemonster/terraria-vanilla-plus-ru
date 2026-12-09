@@ -4,8 +4,27 @@
   "pages_project": "terraria-vanilla-plus-ru",
   "pages_directory": "pages",
   "pages_url": "https://terraria-vanilla-plus-ru.pages.dev/",
-  "publication_state": "source_ready_not_yet_published",
+  "publication_state": "source_published",
   "steam_guide_state": "draft_source_only_no_guide_id",
   "no_existing_game_repository_found_by_owner": true,
-  "pages_mode": "self_contained_worker_direct_upload_empty_assets_manifest"
+  "pages_mode": "self_contained_worker_direct_upload_empty_assets_manifest",
+  "source_baseline_observation": {
+    "observed_utc": "2026-12-09T20:32:45.129905+00:00",
+    "branch": "main",
+    "local_head": "6ad3050bba290679eade8e1210af7da90f15351e",
+    "remote_main": "6ad3050bba290679eade8e1210af7da90f15351e",
+    "working_tree": "clean",
+    "primary_sha256": "805f77f58b770a44b3a72a14414ce7bb778042df1fd19fa10477076f38e88b9a"
+  },
+  "pages_observation_before_this_update": {
+    "observed_utc": "2026-12-09T20:21:27.465312+00:00",
+    "http_status": 200,
+    "html_sha256": "1260351eeaf5fee2da4137eef70327f513afee8edb85f86f69312d75f3eca1bb",
+    "source_site_sha256": "3706a5d34354bf91296c09c8f27ee6c4b4a2dbc372b8ac58e054e9119068df38",
+    "source_worker_sha256": "7f001ccd2efdc5827ef1b78e31e0530497411fffcf69cea8c840902cfaf31f76",
+    "matches_source_site": false,
+    "matches_source_worker_embedded_html": true,
+    "primary_sha256": "7876a67920ca9f062e9249c6ea268d7d50be6e6d220bdf09c3a7d5e66a56826e"
+  },
+  "pages_status_update": "prepared_source_requires_separate_deployment_and_fresh_readback"
 }

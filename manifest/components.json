@@ -193,14 +193,15 @@
     }
   ],
   "native_acceptance": {
-    "scope": "menu and normal exit",
-    "application_exit_code": 0,
-    "personal_world_opened": false,
-    "status_text": "Все десять модов загружены до русского главного меню; выход через «Выйти» завершился штатно, код 0. Принята проверка запуска и выхода 9 декабря в 00:17 МСК. Новая игровая сессия с двумя добавленными модами отдельно не проверена.",
-    "evidence_sha256": {
-      "terraria-observe-menu-01.json": "e08f64b15707e4a88acc2392d5ad065f9b68175eae7d7a1eb23186f6525b6435",
-      "terraria-terminal-inhibit.json": "6d62f53c789f0f5fa08eb1a3dc513312027f2c735b6cdb3361b3384cef90bc47"
-    }
+    "observed_date": "2026-12-09",
+    "status": "QOL_RU1_CYCLE_AND_LATER_HEADERFIX_RESTORE_ACCEPTED",
+    "status_text": "9 декабря на Steam Deck создан отдельный мир с десятью модами: добыча, сохранение и холодная загрузка QOL-RU1 приняты. После QOL-RU1-headerfix проверены исправленный русский заголовок, загрузка того же мира, сохранение и штатный выход. Долгое прохождение и полный перевод ещё не приняты.",
+    "acceptance_file": "docs/verification/2026-12-09-qol-native.json",
+    "acceptance_sha256": "a93e1abd32b3aec96206742e329c4f4dc2ef0a21839b9be9de7f48a02eeacced",
+    "scope": "QOL-RU1 full save/cold cycle; later headerfix UI, previous-world restore, save and exit 0; no repeated full same-headerfix cycle",
+    "physical_controller_verified": false,
+    "full_gameplay_verified": false,
+    "same_headerfix_full_save_cold_cycle_repeated": false
   },
   "own_calamity_source": {
     "revision": "C478-RU1",
@@ -214,5 +215,18 @@
     "gameplay_code_changes": false,
     "reproduction": "EXACT_C478_RU1_REPRODUCED_IN_MEMORY",
     "reproduction_receipt_sha256": "5e9ee9f390e16123a25423e09c089d2035b2a558dca1072a8238fb76642fb579"
-  }
+  },
+  "native_acceptance_history": [
+    {
+      "scope": "menu and normal exit",
+      "application_exit_code": 0,
+      "personal_world_opened": false,
+      "status_text": "Все десять модов загружены до русского главного меню; выход через «Выйти» завершился штатно, код 0. Принята проверка запуска и выхода 9 декабря в 00:17 МСК. Новая игровая сессия с двумя добавленными модами отдельно не проверена.",
+      "evidence_sha256": {
+        "terraria-observe-menu-01.json": "e08f64b15707e4a88acc2392d5ad065f9b68175eae7d7a1eb23186f6525b6435",
+        "terraria-terminal-inhibit.json": "6d62f53c789f0f5fa08eb1a3dc513312027f2c735b6cdb3361b3384cef90bc47"
+      }
+    }
+  ],
+  "installed_tmod_pins_scope": "Historical initial installation snapshot at installation.finished_utc; subsequent owned QOL text revisions and current Ore/Fargo hashes are recorded in manifest/qol-ru1.json and docs/verification/2026-12-09-qol-native.json"
 }
