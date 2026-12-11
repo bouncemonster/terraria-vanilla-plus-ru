@@ -1,0 +1,480 @@
+{
+  "schema": 1,
+  "name": "MagicStorage",
+  "mod_version": "0.7.0.11",
+  "compiled_tmodloader": "2025.7.3.0",
+  "checked_tmodloader": "2026.10.3.1",
+  "workshop_id": "2563309347",
+  "workshop_manifest": "3092052560623483097",
+  "member": "Localization/ru-RU.hjson",
+  "member_count": 540,
+  "source": {
+    "bytes": 1660730,
+    "sha256": "58b382ec0f9845f5430e5f4746642cb938a482dfacb3b62eac79b932fb6b959f"
+  },
+  "previous_deck": {
+    "bytes": 1660601,
+    "sha256": "6eac5879dce3c3b9f7563c8a440784c6641270bac9b3eaf3ccaa4873d2ea7eda"
+  },
+  "result": {
+    "bytes": 1660607,
+    "sha256": "973aa4ff823816a91af2aa72291059d3441349d86aadba27f358fe0c24143f57"
+  },
+  "source_locale": {
+    "bytes": 93277,
+    "sha256": "c3bb171ae0f1a7c29fc52e5284a8093effd06654a26ddc8d2f7bd1ca7c7e7f86"
+  },
+  "result_locale": {
+    "bytes": 92985,
+    "sha256": "7a43ea7b11b7a3d41809b6b7ca96572253e95189beb06de45fff142fa7e5ee5c"
+  },
+  "change_scope": {
+    "retained_deck_translated_keys": 13,
+    "new_keys": [
+      "Mods.MagicStorage.Dialogue.Golem.Help27",
+      "Mods.MagicStorage.Dialogue.Golem.Help28"
+    ],
+    "new_colored_captions": {
+      "Left Arrow": 1,
+      "Right Arrow": 1,
+      "Right Click": 2
+    }
+  },
+  "splices": [
+    {
+      "offset": 18645,
+      "remove_bytes": 0,
+      "insert_text": "Предметов: "
+    },
+    {
+      "offset": 18654,
+      "remove_bytes": 6,
+      "insert_text": ""
+    },
+    {
+      "offset": 18674,
+      "remove_bytes": 4,
+      "insert_text": "Хеш"
+    },
+    {
+      "offset": 18679,
+      "remove_bytes": 4,
+      "insert_text": "данных"
+    },
+    {
+      "offset": 18717,
+      "remove_bytes": 0,
+      "insert_text": "Байт: "
+    },
+    {
+      "offset": 18720,
+      "remove_bytes": 6,
+      "insert_text": ""
+    },
+    {
+      "offset": 22448,
+      "remove_bytes": 3,
+      "insert_text": ""
+    },
+    {
+      "offset": 22477,
+      "remove_bytes": 1,
+      "insert_text": "Параметр «"
+    },
+    {
+      "offset": 22560,
+      "remove_bytes": 1,
+      "insert_text": "»"
+    },
+    {
+      "offset": 22562,
+      "remove_bytes": 6,
+      "insert_text": "в"
+    },
+    {
+      "offset": 22569,
+      "remove_bytes": 2,
+      "insert_text": "настройках"
+    },
+    {
+      "offset": 22572,
+      "remove_bytes": 5,
+      "insert_text": "«"
+    },
+    {
+      "offset": 22642,
+      "remove_bytes": 1,
+      "insert_text": "»"
+    },
+    {
+      "offset": 22644,
+      "remove_bytes": 3,
+      "insert_text": "должен"
+    },
+    {
+      "offset": 22648,
+      "remove_bytes": 2,
+      "insert_text": "быть"
+    },
+    {
+      "offset": 22651,
+      "remove_bytes": 2,
+      "insert_text": "включён."
+    },
+    {
+      "offset": 37140,
+      "remove_bytes": 4,
+      "insert_text": "вручную"
+    },
+    {
+      "offset": 39768,
+      "remove_bytes": 6,
+      "insert_text": "Magic Storage "
+    },
+    {
+      "offset": 39780,
+      "remove_bytes": 72,
+      "insert_text": "ь"
+    },
+    {
+      "offset": 39857,
+      "remove_bytes": 2,
+      "insert_text": "единённые станции: они уменьшают число "
+    },
+    {
+      "offset": 39863,
+      "remove_bytes": 2,
+      "insert_text": "боч"
+    },
+    {
+      "offset": 39867,
+      "remove_bytes": 42,
+      "insert_text": ""
+    },
+    {
+      "offset": 39943,
+      "remove_bytes": 6,
+      "insert_text": "нужно"
+    },
+    {
+      "offset": 39952,
+      "remove_bytes": 6,
+      "insert_text": ""
+    },
+    {
+      "offset": 39960,
+      "remove_bytes": 17,
+      "insert_text": ""
+    },
+    {
+      "offset": 40003,
+      "remove_bytes": 2,
+      "insert_text": "ь"
+    },
+    {
+      "offset": 40041,
+      "remove_bytes": 126,
+      "insert_text": ""
+    },
+    {
+      "offset": 40182,
+      "remove_bytes": 2,
+      "insert_text": "с"
+    },
+    {
+      "offset": 40186,
+      "remove_bytes": 4,
+      "insert_text": "ед"
+    },
+    {
+      "offset": 40194,
+      "remove_bytes": 10,
+      "insert_text": "ё"
+    },
+    {
+      "offset": 40228,
+      "remove_bytes": 21,
+      "insert_text": "объ"
+    },
+    {
+      "offset": 40253,
+      "remove_bytes": 2,
+      "insert_text": "иня"
+    },
+    {
+      "offset": 40260,
+      "remove_bytes": 2,
+      "insert_text": ""
+    },
+    {
+      "offset": 40266,
+      "remove_bytes": 2,
+      "insert_text": "зможно"
+    },
+    {
+      "offset": 40272,
+      "remove_bytes": 11,
+      "insert_text": ""
+    },
+    {
+      "offset": 40285,
+      "remove_bytes": 2,
+      "insert_text": ""
+    },
+    {
+      "offset": 40302,
+      "remove_bytes": 0,
+      "insert_text": ","
+    },
+    {
+      "offset": 40303,
+      "remove_bytes": 4,
+      "insert_text": "использов"
+    },
+    {
+      "offset": 40309,
+      "remove_bytes": 6,
+      "insert_text": "нных"
+    },
+    {
+      "offset": 40316,
+      "remove_bytes": 8,
+      "insert_text": "п"
+    },
+    {
+      "offset": 40328,
+      "remove_bytes": 4,
+      "insert_text": " её изгот"
+    },
+    {
+      "offset": 40336,
+      "remove_bytes": 13,
+      "insert_text": "лении"
+    },
+    {
+      "offset": 40558,
+      "remove_bytes": 4,
+      "insert_text": "вручную"
+    },
+    {
+      "offset": 40788,
+      "remove_bytes": 4,
+      "insert_text": "вручную"
+    },
+    {
+      "offset": 41022,
+      "remove_bytes": 4,
+      "insert_text": "вручную"
+    },
+    {
+      "offset": 41110,
+      "remove_bytes": 6,
+      "insert_text": "Magic Storage "
+    },
+    {
+      "offset": 41122,
+      "remove_bytes": 72,
+      "insert_text": "ь"
+    },
+    {
+      "offset": 41199,
+      "remove_bytes": 2,
+      "insert_text": "единённые станции: они уменьшают число "
+    },
+    {
+      "offset": 41205,
+      "remove_bytes": 2,
+      "insert_text": "боч"
+    },
+    {
+      "offset": 41209,
+      "remove_bytes": 42,
+      "insert_text": ""
+    },
+    {
+      "offset": 41285,
+      "remove_bytes": 6,
+      "insert_text": "нужно"
+    },
+    {
+      "offset": 41294,
+      "remove_bytes": 6,
+      "insert_text": ""
+    },
+    {
+      "offset": 41302,
+      "remove_bytes": 17,
+      "insert_text": ""
+    },
+    {
+      "offset": 41345,
+      "remove_bytes": 2,
+      "insert_text": "ь"
+    },
+    {
+      "offset": 41383,
+      "remove_bytes": 126,
+      "insert_text": ""
+    },
+    {
+      "offset": 41524,
+      "remove_bytes": 2,
+      "insert_text": "с"
+    },
+    {
+      "offset": 41528,
+      "remove_bytes": 4,
+      "insert_text": "ед"
+    },
+    {
+      "offset": 41536,
+      "remove_bytes": 10,
+      "insert_text": "ё"
+    },
+    {
+      "offset": 41570,
+      "remove_bytes": 21,
+      "insert_text": "объ"
+    },
+    {
+      "offset": 41595,
+      "remove_bytes": 2,
+      "insert_text": "иня"
+    },
+    {
+      "offset": 41602,
+      "remove_bytes": 2,
+      "insert_text": ""
+    },
+    {
+      "offset": 41608,
+      "remove_bytes": 2,
+      "insert_text": "зможно"
+    },
+    {
+      "offset": 41614,
+      "remove_bytes": 11,
+      "insert_text": ""
+    },
+    {
+      "offset": 41627,
+      "remove_bytes": 2,
+      "insert_text": ""
+    },
+    {
+      "offset": 41644,
+      "remove_bytes": 0,
+      "insert_text": ","
+    },
+    {
+      "offset": 41645,
+      "remove_bytes": 4,
+      "insert_text": "использов"
+    },
+    {
+      "offset": 41651,
+      "remove_bytes": 6,
+      "insert_text": "нных"
+    },
+    {
+      "offset": 41658,
+      "remove_bytes": 8,
+      "insert_text": "п"
+    },
+    {
+      "offset": 41670,
+      "remove_bytes": 4,
+      "insert_text": " её изгот"
+    },
+    {
+      "offset": 41678,
+      "remove_bytes": 0,
+      "insert_text": "лении"
+    },
+    {
+      "offset": 41815,
+      "remove_bytes": 4,
+      "insert_text": "вручную"
+    },
+    {
+      "offset": 42021,
+      "remove_bytes": 4,
+      "insert_text": "вручную"
+    },
+    {
+      "offset": 42077,
+      "remove_bytes": 220,
+      "insert_text": ""
+    },
+    {
+      "offset": 42560,
+      "remove_bytes": 4,
+      "insert_text": "вручную"
+    },
+    {
+      "offset": 42905,
+      "remove_bytes": 4,
+      "insert_text": "вручную"
+    },
+    {
+      "offset": 52539,
+      "remove_bytes": 4,
+      "insert_text": "Стрелка"
+    },
+    {
+      "offset": 52544,
+      "remove_bytes": 5,
+      "insert_text": "влево"
+    },
+    {
+      "offset": 52564,
+      "remove_bytes": 5,
+      "insert_text": "Стрелка"
+    },
+    {
+      "offset": 52570,
+      "remove_bytes": 5,
+      "insert_text": "вправо"
+    },
+    {
+      "offset": 52816,
+      "remove_bytes": 5,
+      "insert_text": "Правая"
+    },
+    {
+      "offset": 52822,
+      "remove_bytes": 5,
+      "insert_text": "кнопка мыши"
+    },
+    {
+      "offset": 53065,
+      "remove_bytes": 5,
+      "insert_text": "Правая"
+    },
+    {
+      "offset": 53071,
+      "remove_bytes": 5,
+      "insert_text": "кнопка мыши"
+    },
+    {
+      "offset": 56284,
+      "remove_bytes": 6,
+      "insert_text": "Привязка"
+    },
+    {
+      "offset": 64567,
+      "remove_bytes": 7,
+      "insert_text": "Игроки"
+    },
+    {
+      "offset": 74783,
+      "remove_bytes": 10,
+      "insert_text": "Мерцание"
+    },
+    {
+      "offset": 81334,
+      "remove_bytes": 5,
+      "insert_text": "Владелец"
+    }
+  ]
+}
