@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "game": "Terraria 1.4.4.9",
+  "tmodloader": "2026.10.3.1",
+  "mod": "OreExcavator 0.8.9",
+  "file": "profile/input profiles.json",
+  "selected_profile": "Custom",
+  "input_mode": "Mouse And Keyboard",
+  "action": "Mods.OreExcavator.KeyBinds.Excavate",
+  "suggested_default": [
+    "V"
+  ],
+  "apply_when": "The action is unassigned and V is unused in the keyboard gameplay and keyboard UI maps."
+}
