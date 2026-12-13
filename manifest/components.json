@@ -228,5 +228,14 @@
       }
     }
   ],
-  "installed_tmod_pins_scope": "Historical initial installation snapshot at installation.finished_utc; subsequent owned QOL text revisions and current Ore/Fargo hashes are recorded in manifest/qol-ru1.json and docs/verification/2026-12-09-qol-native.json"
+  "installed_tmod_pins_scope": "Historical initial installation snapshot at installation.finished_utc; subsequent owned QOL text revisions and current Ore/Fargo hashes are recorded in manifest/qol-ru1.json and docs/verification/2026-12-09-qol-native.json",
+  "version_reconciliation": {
+    "name": "CalamityMod",
+    "observed_date": "2026-12-13",
+    "installed_version": "2.2.4",
+    "status": "CALAMITY_INSTALLED_METADATA_CONFIRMED",
+    "evidence_file": "docs/verification/2026-12-13-calamity-version.json",
+    "evidence_sha256": "0f7778f25295138c08eac41c77453c6b4293480f1fa4d7dcbc65db6bf1463481",
+    "new_native_acceptance": false
+  }
 }

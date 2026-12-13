@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "observed_utc": "2026-12-13T13:56:03.079328+00:00",
+  "status": "CALAMITY_INSTALLED_METADATA_CONFIRMED",
+  "scope": "Метаданные установленного CalamityMod.tmod на Steam Deck.",
+  "workshop_id": "2824688072",
+  "package": {
+    "bytes": 120256123,
+    "sha256": "d50fea9025f88ee2073c00e3482976ca1e6ea54d0b8770eb7810bb7b280397d6",
+    "members": 10610
+  },
+  "header": {
+    "name": "CalamityMod",
+    "version": "2.2.4",
+    "tml_build": "2026.6.3.4"
+  },
+  "Info": {
+    "version": "2.2.4",
+    "displayName": "Calamity Mod",
+    "author": "The Calamity Dev Team",
+    "buildVersion": "2026.6.3.4",
+    "modReferences": [
+      "CalamityModMusic"
+    ]
+  },
+  "checks": {
+    "header_and_info_agree": true,
+    "installation_pin_matches": [
+      "name",
+      "version",
+      "tml_build",
+      "bytes",
+      "sha256"
+    ],
+    "content_sha1_verified": true,
+    "signature_present": false,
+    "signature_cryptographically_verified": false
+  },
+  "parser_sha256": "e312031c97a638afa01515b4aa7e0577ea41d5aad8dd013c6ddd261e018497f0",
+  "workshop_changelog": {
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/changelog/2824688072",
+    "highest_version_seen": "2.2.2",
+    "scope": "Только доступные при сверке записи. Актуальная версия во всём Workshop не установлена."
+  },
+  "conclusion": "В установленном пакете подтверждена версия 2.2.4. Размер и SHA-256 совпали с записью от 8 декабря. Оснований понижать версию по доступной истории изменений нет.",
+  "limits": "Для сборки мода использован tModLoader 2026.6.3.4 по данным пакета. Загрузку мода и зависимости в игре не проверяли. Подпись пакета отсутствует, подлинность издателя не подтверждена.",
+  "game_or_mod_code_executed": false,
+  "files_changed": false,
+  "save_files_read": false,
+  "new_native_acceptance": false
+}
